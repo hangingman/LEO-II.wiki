@@ -1,5 +1,7 @@
 # How to build
 
+* tested by Debian(bookworm)
+
 ## prepare ocaml
 
 - LEO-II requires Bytes module because of commit [dda2dd4e3a4beb6fbe9f8524edb0082e35f9e30d](https://github.com/hangingman/LEO-II/commit/dda2dd4e3a4beb6fbe9f8524edb0082e35f9e30d) 
