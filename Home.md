@@ -10,6 +10,9 @@
 $ sudo apt-get install opam
 $ opam switch create ocaml-base-compiler.4.02.0
 $ eval $(opam env --switch=ocaml-base-compiler.4.02.0)
+$ ocaml -version
+The OCaml toplevel, version 4.02.0
+
 $ opam install camlp4
 ```
 
