@@ -10,10 +10,12 @@
 $ sudo apt-get install opam
 $ opam switch create ocaml-base-compiler.4.02.0
 $ eval $(opam env --switch=ocaml-base-compiler.4.02.0)
+$ opam install camlp4
+
 $ ocaml -version
 The OCaml toplevel, version 4.02.0
-
-$ opam install camlp4
+$ gcc --version
+gcc (Debian 12.2.0-14) 12.2.0
 ```
 
 ## leo2 build
@@ -22,4 +24,6 @@ $ opam install camlp4
 $ cd /usr/local/src
 $ git clone git@github.com:hangingman/LEO-II.git leo2
 $ cd /usr/local/src/leo2/src
+
+$ ./configure && make
 ```
