@@ -38,4 +38,5 @@ LEO-II version v1.7  (compiled on Unix with OCaml-4.02.0)
 ```list
 $ sudo apt-get install eprover
 $ vim ~/.leoatprc
+e = /usr/bin/eprover
 ```
