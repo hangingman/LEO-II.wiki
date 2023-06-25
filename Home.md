@@ -30,3 +30,12 @@ $ ./configure && make
 $ /usr/local/src/leo2/bin/leo --version
 LEO-II version v1.7  (compiled on Unix with OCaml-4.02.0)
 ```
+
+## integrate with eprover
+
+* https://packages.debian.org/source/bookworm/eprover
+
+```list
+$ sudo apt-get install eprover
+$ vim ~/.leoatprc
+```
