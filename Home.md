@@ -26,4 +26,7 @@ $ git clone git@github.com:hangingman/LEO-II.git leo2
 $ cd /usr/local/src/leo2/src
 
 $ ./configure && make
+
+$ /usr/local/src/leo2/bin/leo --version
+LEO-II version v1.7  (compiled on Unix with OCaml-4.02.0)
 ```
